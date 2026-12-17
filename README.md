@@ -1,6 +1,6 @@
 # LangGraph Conditional RAG Demo
 
-A Retrieval-Augmented Generation (RAG) assistant built with **LangGraph**, **LangChain**, **Google Gemini**, **HuggingFace Embeddings**, and **ChromaDB**.
+A Retrieval-Augmented Generation (RAG) assistant built with **LangGraph**,  and **ChromaDB**.
 
 The agent classifies each incoming user question and routes it dynamically:
 - **Policy / Return questions** are routed through the ChromaDB vector retriever and answered strictly from retrieved company documents.
